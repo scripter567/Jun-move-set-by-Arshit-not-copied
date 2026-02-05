@@ -1,0 +1,188 @@
+- Made by Arshit the jun moveset not copied!!
+-- Move Names
+_G.v1 = game.Players
+_G.v2 = _G.v1.LocalPlayer
+_G.v3 = _G.v2.PlayerGui
+_G.v4 = _G.v3:FindFirstChild("Hotbar")
+_G.v5 = _G.v4:FindFirstChild("Backpack")
+_G.v6 = _G.v5:FindFirstChild("Hotbar")
+
+-- Move 1
+_G.v7 = _G.v6:FindFirstChild("1").Base
+_G.v8 = _G.v7.ToolName
+_G.v8.Text = "One inch punch"
+
+-- Move 2
+_G.v9 = _G.v6:FindFirstChild("2").Base
+_G.v10 = _G.v9.ToolName
+_G.v10.Text = "Martial artist combo"
+
+-- Move 3
+_G.v11 = _G.v6:FindFirstChild("3").Base
+_G.v12 = _G.v11.ToolName
+_G.v12.Text = "Throw off"
+
+-- Move 4
+_G.v13 = _G.v6:FindFirstChild("4").Base
+_G.v14 = _G.v13.ToolName
+_G.v14.Text = "Killer"
+
+_G.v15 = game:GetService("Players")
+_G.v16 = _G.v15.LocalPlayer
+_G.v17 = _G.v16:WaitForChild("PlayerGui")
+
+_G.v18 = function()
+    _G.v19 = _G.v17:FindFirstChild("ScreenGui")
+    if _G.v19 then
+        _G.v20 = _G.v19:FindFirstChild("MagicHealth")
+        if _G.v20 then
+            _G.v21 = _G.v20:FindFirstChild("TextLabel")
+            if _G.v21 then
+                _G.v21.Text = "No more games"
+            end
+        end
+    end
+end
+
+_G.v22 = _G.v17.DescendantAdded
+_G.v22:Connect(_G.v18)
+
+_G.v18()
+
+-- Animation Replacements
+_G.v23 = game.Players.LocalPlayer
+_G.v24 = _G.v23.Character or _G.v23.CharacterAdded:Wait()
+_G.v25 = _G.v24:WaitForChild("Humanoid")
+
+_G.v26 = function(_G.v27)
+    if _G.v27.Animation.AnimationId == "rbxassetid://18715842262" then
+        _G.v28 = game.Players.LocalPlayer
+        _G.v29 = _G.v28.Character:WaitForChild("Humanoid")
+        
+        for _, _G.v30 in pairs(_G.v29:GetPlayingAnimationTracks()) do
+            _G.v30:Stop()
+        end
+        
+        _G.v31 = Instance.new("Animation")
+        _G.v31.AnimationId = "rbxassetid://13073745835"
+        _G.v32 = _G.v29:LoadAnimation(_G.v31)
+        
+        _G.v32:Play()
+        _G.v32:AdjustSpeed(1.0)
+    end
+    elseif _G.v27.Animation.AnimationId == "rbxassetid://18715831781" then
+        _G.v33 = game.Players.LocalPlayer
+        _G.v34 = _G.v33.Character:WaitForChild("Humanoid")
+        
+        for _, _G.v35 in pairs(_G.v34:GetPlayingAnimationTracks()) do
+            _G.v35:Stop()
+        end
+        
+        _G.v36 = Instance.new("Animation")
+        _G.v36.AnimationId = "rbxassetid://13560306510"
+        _G.v37 = _G.v34:LoadAnimation(_G.v36)
+        
+        _G.v37:Play()
+        _G.v37:AdjustSpeed(1.0)
+    end
+    elseif _G.v27.Animation.AnimationId == "rbxassetid://18715845645" then
+        _G.v33 = game.Players.LocalPlayer
+        _G.v34 = _G.v33.Character:WaitForChild("Humanoid")
+        
+        for _, _G.v35 in pairs(_G.v34:GetPlayingAnimationTracks()) do
+            _G.v35:Stop()
+        end
+        
+        _G.v36 = Instance.new("Animation")
+        _G.v36.AnimationId = "rbxassetid://16944345619"
+        _G.v37 = _G.v34:LoadAnimation(_G.v36)
+        
+        _G.v37:Play()
+        _G.v37:AdjustSpeed(1.0)
+    end
+    elseif _G.v27.Animation.AnimationId == "rbxassetid://18715837899" then
+        _G.v33 = game.Players.LocalPlayer
+        _G.v34 = _G.v33.Character:WaitForChild("Humanoid")
+        
+        for _, _G.v35 in pairs(_G.v34:GetPlayingAnimationTracks()) do
+            _G.v35:Stop()
+        end
+        
+        _G.v36 = Instance.new("Animation")
+        _G.v36.AnimationId = "rbxassetid://18715837899"
+        _G.v37 = _G.v34:LoadAnimation(_G.v36)
+        
+        _G.v37:Play()
+        _G.v37:AdjustSpeed(1.0)
+    end
+    elseif _G.v27.Animation.AnimationId == "rbxassetid://16746843881" then
+        _G.v33 = game.Players.LocalPlayer
+        _G.v34 = _G.v33.Character:WaitForChild("Humanoid")
+        
+        for _, _G.v35 in pairs(_G.v34:GetPlayingAnimationTracks()) do
+            _G.v35:Stop()
+        end
+        
+        _G.v36 = Instance.new("Animation")
+        _G.v36.AnimationId = "rbxassetid://16746843881"
+        _G.v37 = _G.v34:LoadAnimation(_G.v36)
+        
+        _G.v37:Play()
+        _G.v37:AdjustSpeed(1.0)
+    end
+end
+
+_G.v25.AnimationPlayed:Connect(_G.v26)
+
+-- VFX Effects
+_G.v38 = {
+    {
+        _G.v39 = "rbxassetid://13073745835",
+        _G.v40 = local Test = game.ReplicatedStorage.Emotes.VFX.VfxMods.Flasher.vfx.BlackFlashFx.Main  local test = Test:Clone() test.Parent = game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart")  for _, child in ipairs(test:GetChildren()) do     if child:IsA("ParticleEmitter") then         child:Emit(15)         child.Enabled = true     end end,
+        _G.v41 = 3
+    },
+    {
+        _G.v39 = "rbxassetid://13560306510",
+        _G.v40 = game.ReplicatedStorage.Resources.EsperAwakening.Wave.Part.Main,
+        _G.v41 = 5
+    },
+    {
+        _G.v39 = "rbxassetid://16944345619",
+        _G.v40 = local Test = game.ReplicatedStorage.Emotes.VFX.VfxMods.Flasher.vfx.LastImpactFx.Attachment  local test = Test:Clone() test.Parent = game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart")  for _, child in ipairs(test:GetChildren()) do     if child:IsA("ParticleEmitter") then         child:Emit(15)         child.Enabled = true     end end,
+        _G.v41 = 2
+    },
+    {
+        _G.v39 = "rbxassetid://18715837899",
+        _G.v40 = local Test = game.ReplicatedStorage.Resources.Sorcerer.LimitlessBarrier.Core.Attachment local test = Test:Clone() test.Parent = game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart")  for _, child in ipairs(test:GetChildren()) do     if child:IsA("ParticleEmitter") then         child:Emit(15)         child.Enabled = true     end end,
+        _G.v41 = 3
+    }}
+
+_G.v42 = function()
+    _G.v43 = game.Players.LocalPlayer
+    _G.v44 = _G.v43.Character or _G.v43.CharacterAdded:Wait()
+    _G.v45 = _G.v44:WaitForChild("Humanoid")
+    
+    _G.v45.AnimationPlayed:Connect(function(_G.v46)
+        for _, _G.v47 in ipairs(_G.v38) do
+            if _G.v46.Animation.AnimationId == _G.v47._G.v39 then
+                _G.v48 = _G.v47._G.v40:Clone()
+                _G.v48.Parent = _G.v44:WaitForChild("HumanoidRootPart")
+                
+                for _, _G.v49 in ipairs(_G.v48:GetChildren()) do
+                    if _G.v49:IsA("ParticleEmitter") then
+                        _G.v49:Emit(15)
+                        _G.v49.Enabled = true
+                    end
+                end
+                
+                task.delay(_G.v47._G.v41, function()
+                    if _G.v48 then
+                        _G.v48:Destroy()
+                    end
+                end)
+            end
+        end
+    end)
+end
+
+_G.v42()
